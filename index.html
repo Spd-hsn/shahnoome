@@ -38,7 +38,33 @@
 .app-section .launch-ribbon{background:#11223c;color:#ffe4a0}
 .app-section .app-final{background:linear-gradient(120deg,#101e37,#64283b)}
 @media(max-width:600px){.yalda-banner{min-height:180px;object-fit:cover;object-position:center}.yalda-banner-action{padding:12px}.yalda-open{width:100%;max-width:390px}}
-</style></head>
+</style><style id="registration-contrast-fix">
+/* Registration section: stronger contrast on both language pages. */
+#register .cta-band {
+  background: #153f3d;
+  color: #fff9ec;
+  border: 2px solid #cba45b;
+  box-shadow: 0 16px 42px rgba(13, 49, 47, .18);
+}
+#register .cta-band h2 { color: #fff3d4; }
+#register .cta-band > p,
+#register .cta-band .cta-note { color: #f5f0e5; }
+#register .contacts a {
+  background: #fffaf0;
+  color: #124d48;
+  border: 2px solid #e6c47b;
+  font-weight: 800;
+  box-shadow: 0 4px 12px rgba(0,0,0,.14);
+}
+#register .contacts a:hover,
+#register .contacts a:focus-visible {
+  background: #ffe4a3;
+  color: #103c38;
+  outline: 2px solid #fff9ec;
+  outline-offset: 3px;
+}
+</style>
+</head>
 <body>
 <header>
 <div class="wrap"><nav>
